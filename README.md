@@ -14,3 +14,18 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Hi, I'm Billy 👋
+
+Photographer with competency web developement and state certified game designer from Germany. I like trying new things and learning.
+
+## What I work with
+- **Languages:** Web Fullstack, NextJS
+- **Other Tools: Blender, Godot
+
+## Featured projects
+- [**Project name**](link): one line on what it does
+- [**Project name**](link): one line on what it does
+
+## Get in touch
+· [Portfolio](kasparskoda.me) ·
