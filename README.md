@@ -1,7 +1,5 @@
 # Hi, I'm Kaspar 👋
 
----
-
 Photographer with competency web developement and state certified game designer from Germany. I like trying new things and learning.
 
 ## What I work with
